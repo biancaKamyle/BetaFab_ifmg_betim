@@ -1,14 +1,14 @@
 :root {
-    --bg-color: #121212;
-    --card-bg: #1e1e1e;
-    --text-color: #ffffff;
-    --accent-color: #bb86fc;
-    --secondary-color: #03dac6;
-    --error-color: #cf6679;
+    --bg-color: #0f172a;        
+    --card-bg: #1e293b;        
+    --text-color: #f8fafc;
+    --accent-color: #1E3A8A;   
+    --success-color: #10B981;  
+    --error-color: #EF4444;    
 }
 
 body {
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', 'Roboto Mono', sans-serif; 
     background-color: var(--bg-color);
     color: var(--text-color);
     margin: 0;
@@ -157,4 +157,16 @@ button:hover {
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
+}
+
+.alert-low-oee {
+    color: var(--error-color) !important;
+    border: 2px solid var(--error-color);
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.7; }
+    100% { opacity: 1; }
 }

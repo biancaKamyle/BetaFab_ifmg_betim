@@ -1,6 +1,6 @@
 # Instruções de Execução
 
-Este projeto "OEE Dashboard" consiste em um backend FastAPI, um frontend estático e uma simulação de dados ESP32.
+Este projeto "BetaFAB" consiste em um backend FastAPI, um frontend estático e uma simulação de dados ESP32.
 
 
 ## Passo 1: Configurar o Ambiente

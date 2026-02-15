@@ -4,7 +4,7 @@ import json
 import random
 import time
 
-SERVER_URL = "ws://localhost:8002/ws/device"
+SERVER_URL = "ws://127.0.0.1:9000/ws/device"
 
 async def simulate_device():
     async with websockets.connect(SERVER_URL) as websocket:
@@ -31,7 +31,7 @@ async def simulate_device():
 
             await websocket.send(json.dumps(data))
             print(f"Sent: {data}")
-            await asyncio.sleep(1)
+            await asyncio.sleep(10)
 
 if __name__ == "__main__":
     try:

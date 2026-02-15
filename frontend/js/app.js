@@ -62,7 +62,7 @@ function initDashboard() {
         const ctx = el.getContext('2d');
         gaugeCharts[id] = new Chart(ctx, {
             type: 'doughnut',
-            data: { datasets: [{ data: [0, 100], backgroundColor: ['#4caf50', '#444'], hoverOffset: 0 }] },
+            data: { datasets: [{ data: [0, 100], backgroundColor: ['#10B981', '#444'], hoverOffset: 0 }] },
             options: { cutout: '80%', rotation: -90, circumference: 180, plugins: { legend: { display: false } } }
         });
     });
@@ -74,7 +74,7 @@ function initDashboard() {
         const ctxG = elG.getContext('2d');
         globalGauge = new Chart(ctxG, {
             type: 'doughnut',
-            data: { datasets: [{ data: [0, 100], backgroundColor: ['#1976d2', '#444'] }] },
+            data: { datasets: [{ data: [0, 100], backgroundColor: ['#1E3A8A', '#444'] }] },
             options: { cutout: '75%', rotation: -90, circumference: 180, plugins: { legend: { display: false } } }
         });
     }
@@ -150,7 +150,7 @@ function handleRecord(rec) {
         // Mark specific machine(s) offline visually
         if (rec.machine_id && gaugeCharts[rec.machine_id]) {
             gaugeCharts[rec.machine_id].data.datasets[0].data = [0, 100];
-            gaugeCharts[rec.machine_id].data.datasets[0].backgroundColor = ['#888', '#444'];
+            gaugeCharts[rec.machine_id].data.datasets[0].backgroundColor = ['#EF4444', '#444'];
             gaugeCharts[rec.machine_id].update('none');
             const el = document.getElementById(`oee_${rec.machine_id}`);
             if (el) el.innerText = 'OFFLINE';
